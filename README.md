@@ -9,6 +9,7 @@ Xavier High School - Class of 2028
 
 ### Projects:
 - [Sailing Strait](https://github.com/EtheEthical/Sailing-Strait) - [Python]
+- [Death By DVD](https://github.com/EtheEthical/Death-By-DVD) - [Python]
 
 ### Contributions:
 - Xavier High School FullMetal Kestrels FTC Team - 2024-2025 [Java]

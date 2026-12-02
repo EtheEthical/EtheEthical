@@ -8,12 +8,16 @@ I'm a Python & Java developer who LOVES astronomy and astrophysics!  I started c
 Xavier High School - Class of 2028
 
 ### Projects:
-- [Sailing Strait](https://github.com/EtheEthical/Sailing-Strait) - [Python]
-- [Death By DVD](https://github.com/EtheEthical/Death-By-DVD) - [Python]
+- [Sailing Strait](https://github.com/EtheEthical/Sailing-Strait)
+- [Death By DVD](https://github.com/EtheEthical/Death-By-DVD)
+- [FTC Programming Guide](https://etheethical.github.io/FullMetalCodeDocs)
 
 ### Contributions:
-- Xavier High School FullMetal Kestrels FTC Team - 2024-2025 [Java]
-- Xavier High School SemiPlatinum Penguins FTC Team - 2025-Present [Java]
+- FTC Team 15668 FullMetal Kestrels - 2024-2025 
+- FTC Team 18978 SemiPlatinum Penguins - 2025-2026 
+- FTC Team 17703 FullMetal Peregrines - 2026-Present
 
+## Publications:
+- NGC 281 in [John Read's 100 Targets for Smart Telescopes](https://a.co/d/03E9CQsq) - 2026
 
 
